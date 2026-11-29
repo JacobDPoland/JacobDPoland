@@ -86,11 +86,11 @@
 
 <br>
 
-## Contributions
+## GitHub Activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JacobDPoland/JacobDPoland/output/github-snake-dark.svg">
-    <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/JacobDPoland/JacobDPoland/output/github-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JacobDPoland/JacobDPoland/output/profile-night-green.svg">
+    <img alt="3D chart of my GitHub contributions over the past year, with languages and activity totals" src="https://raw.githubusercontent.com/JacobDPoland/JacobDPoland/output/profile-green.svg">
   </picture>
 </p>
