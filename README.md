@@ -30,7 +30,7 @@
 
 - 🏝️ **President, Islander Cyber Society** at TAMU-CC (Spring 2027)
 - 🥈 **2nd of 13 teams, TCDC Open 2026**, defending a live network against an industry red team
-- 🎤 **Technical talk** on Meshtastic, MeshCore and LoRa mesh networking
+- 🎤 **Technical talk** on Meshtastic, MeshCore, and LoRa mesh networking
 - 📜 **CompTIA Security+** and **CompTIA A+**
 
 <br>
