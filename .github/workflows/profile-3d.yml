@@ -1,5 +1,5 @@
-# Draws the contribution calendar as a 3D chart (with language and activity
-# stats) once a day and publishes the images to the `output` branch, which the
+# Draws the contribution calendar as a 3D chart (with activity stats; the
+# language donut chart is removed) once a day and publishes the images to the `output` branch, which the
 # profile README displays.
 name: 3D contribution chart
 
@@ -22,6 +22,32 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+
+      - name: Remove the language donut chart
+        run: |
+          python3 - profile-3d-contrib <<'PY'
+          # Removes the language donut chart from each generated SVG.
+          # github-profile-3d-contrib v0.9.3 draws it as the top-level group at
+          # translate(40, 520); fail if that isn't found exactly once so a layout
+          # change in the action can't silently publish a broken image.
+          import glob, sys
+          import xml.etree.ElementTree as ET
+
+          ET.register_namespace("", "http://www.w3.org/2000/svg")
+          ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
+          files = sorted(glob.glob(sys.argv[1] + "/*.svg"))
+          if not files:
+              sys.exit("no SVG files found")
+          for path in files:
+              tree = ET.parse(path)
+              root = tree.getroot()
+              pies = [g for g in root if g.tag.endswith("}g") and g.get("transform") == "translate(40, 520)"]
+              if len(pies) != 1:
+                  sys.exit(f"{path}: expected 1 donut chart group, found {len(pies)}")
+              root.remove(pies[0])
+              tree.write(path, encoding="utf-8", xml_declaration=False)
+              print(f"removed donut chart from {path}")
+          PY
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
