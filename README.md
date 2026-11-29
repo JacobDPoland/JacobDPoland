@@ -57,7 +57,7 @@
 
 | Project | Description |
 | --- | --- |
-| [**Low-Cost Soil Moisture Monitoring System**](https://github.com/JacobDPoland/HydroMon-LTE) | Low-cost SDI12 data logger using cellular uplink (AgriLife and 2025 AgTech REEU) |
+| [**HydroMon-LTE**](https://github.com/JacobDPoland/HydroMon-LTE) | Low-cost SDI12 data logger using cellular uplink (AgriLife and 2025 AgTech REEU) |
 | [**CaptureTheIsland**](https://github.com/JacobDPoland/CaptureTheIsland) | Capture-the-flag website in ASP.NET MVC |
 | [**picoCTF 2024**](https://github.com/JacobDPoland/picoCTF2024) · [**2022**](https://github.com/JacobDPoland/picoCTF2022) | My picoCTF challenge solutions |
 | [**Portfolio**](https://jacobdpoland.github.io) | My personal website |
